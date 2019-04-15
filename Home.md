@@ -9,7 +9,9 @@
 ## 接続手順
 1. MBPとArduinoをUSB接続する．
 2. Arduino IDEでボードが「Arduino/Genuino Mega or Mega 2560」，プロセッサが「ATmega2560 (Mega 2560)」，ポートが「/dev/cu.usbmodem...」になっていることを確認．
-3. FoamController.appを起動．
+3. FoamController.appを起動． 
+   
+Maxコントローラで使われている番号とArduinoのピンNo.の関係については，[[ピン番号対応表|ピン番号対応表]]を参照のこと．
 
 
 ## アプリ使用法
